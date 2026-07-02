@@ -36,5 +36,5 @@ normalized.benchmark("Sieve")
 ## Development Setup 
 
 ```
-pip install --editable ."[test]"
+pip install --editable ."[test]" --config-settings editable_mode=strict
 ```
